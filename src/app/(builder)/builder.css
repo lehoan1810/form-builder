@@ -1,0 +1,16 @@
+/* Chỉ dùng token theming công khai của Puck, không động tới class nội bộ. */
+.builder-shell {
+  --puck-font-family: var(--font-sans);
+  --puck-color-interactive: #4f46e5;
+  --puck-color-interactive-hover: #4338ca;
+  --puck-color-interactive-active: #3730a3;
+  --puck-color-interactive-subtle: #eef2ff;
+  --puck-color-interactive-soft: #eef2ff;
+  --puck-color-interactive-soft-hover: #f5f7ff;
+  --puck-color-focus-ring: #6366f1;
+  --puck-color-surface-subtle: #ffffff;
+  --puck-color-surface-muted: #f1f5f9;
+  --puck-color-border: #e2e8f0;
+  --puck-user-sidebar-left-width: 260px;
+  --puck-user-sidebar-right-width: 300px;
+}

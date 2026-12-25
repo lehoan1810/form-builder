@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@import "../features/builder/blocks/blocks.css";
+
+@theme inline {
+  --font-sans: var(--font-be-vietnam), ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-slate-900;
+  }
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+}

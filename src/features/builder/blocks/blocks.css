@@ -1,0 +1,32 @@
+/* Breakpoint trùng với Tailwind: md = 768px, lg = 1024px. */
+.block-font-size {
+  font-size: var(--fs);
+}
+.block-height {
+  height: var(--h);
+}
+.block-grid-columns {
+  grid-template-columns: repeat(var(--cols, 1), minmax(0, 1fr));
+}
+@media (max-width: 1023.98px) {
+  .block-font-size {
+    font-size: var(--fs-md);
+  }
+  .block-height {
+    height: var(--h-md);
+  }
+  .block-grid-columns {
+    grid-template-columns: repeat(var(--cols-md, 1), minmax(0, 1fr));
+  }
+}
+@media (max-width: 767.98px) {
+  .block-font-size {
+    font-size: var(--fs-sm);
+  }
+  .block-height {
+    height: var(--h-sm);
+  }
+  .block-grid-columns {
+    grid-template-columns: repeat(var(--cols-sm, 1), minmax(0, 1fr));
+  }
+}
